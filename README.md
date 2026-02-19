@@ -40,7 +40,7 @@ Aplikasi ini telah memenuhi seluruh kriteria penilaian tugas praktikum:
 4.  Pilih modul **`composeApp`** dan jalankan pada emulator Android atau perangkat fisik.
 
 ##  Cara Menjalankan Unit Test
-1.  Buka folder src/commonTest/kotlin/id/ac/nim123140136/newsfeed/.
+1.  Buka folder `src/commonTest/kotlin/id/ac/nim123140136/newsfeed/`.
 2.  Klik kanan pada file NewsTest.kt.
 3.  Pilih **Run 'NewsTest'**.
 4.  Hasil pengujian akan muncul di tab Run di bagian bawah Android Studio.
