@@ -1,8 +1,8 @@
 # Tugas Praktikum Pertemuan 2 - Pengembangan Aplikasi Mobile News Feed Simulator - Kotlin Multiplatform
 
-**Nama:** Choirunnisa Syawaldina
+**Nama:** Choirunnisa Syawaldina  
 **NIM:** 123140136  
-**Kelas:** Pengembangan Aplikasi Mobile RB Teknik Informatika - Institut Teknologi Sumatera (ITERA)  
+**Kelas:** Pengembangan Aplikasi Mobile RB  
 
 ---
 
@@ -24,11 +24,14 @@ Aplikasi ini telah memenuhi seluruh kriteria penilaian tugas praktikum:
 * **Clean Architecture:** Pemisahan logika yang jelas antara *Repository*, *ViewModel*, dan *UI (Compose)*.
 
 ## 📸 Screenshots
-<img width="374" height="838" alt="Screenshot 2026-02-19 110937" src="https://github.com/user-attachments/assets/2b7c81a4-a4c0-4d0c-8ae5-dc9cb0aae953" />
+<p align="center">
+  <img width="374" height="838" alt="Screenshot 2026-02-19 110937" src="https://github.com/user-attachments/assets/2b7c81a4-a4c0-4d0c-8ae5-dc9cb0aae953" />
+</p>
 
-* **Unit Test**
-<img width="1920" height="1200" alt="Screenshot 2026-02-19 110823" src="https://github.com/user-attachments/assets/4e8084b3-f1fc-41ec-a054-1cce9e1f17f0" />
-
+**Unit Test**
+<p align="center">
+  <img width="1920" height="1200" alt="Screenshot 2026-02-19 110823" src="https://github.com/user-attachments/assets/4e8084b3-f1fc-41ec-a054-1cce9e1f17f0" />
+</p>
 
 ##  Cara Menjalankan Project
 1.  **Clone** repositori ini ke direktori lokal kamu.
