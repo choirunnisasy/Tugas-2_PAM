@@ -26,17 +26,17 @@ Aplikasi ini telah memenuhi seluruh kriteria penilaian tugas praktikum:
 ## 📸 Screenshots
 <img width="374" height="838" alt="Screenshot 2026-02-19 110937" src="https://github.com/user-attachments/assets/2b7c81a4-a4c0-4d0c-8ae5-dc9cb0aae953" />
 
-Unit Test
+* **Unit Test**
 <img width="1920" height="1200" alt="Screenshot 2026-02-19 110823" src="https://github.com/user-attachments/assets/4e8084b3-f1fc-41ec-a054-1cce9e1f17f0" />
 
 
-## ⚙️ Cara Menjalankan
+##  Cara Menjalankan Project
 1.  **Clone** repositori ini ke direktori lokal kamu.
 2.  Buka proyek menggunakan **Android Studio** (Versi Ladybug atau lebih baru).
 3.  Lakukan **Gradle Sync** untuk mengunduh dependensi Coroutines dan Compose.
 4.  Pilih modul **`composeApp`** dan jalankan pada emulator Android atau perangkat fisik.
 
-## 🧪 Cara Menjalankan Unit Test
+##  Cara Menjalankan Unit Test
 1.  Buka folder src/commonTest/kotlin/id/ac/nim123140136/newsfeed/.
 2.  Klik kanan pada file NewsTest.kt.
 3.  Pilih **Run 'NewsTest'**.
